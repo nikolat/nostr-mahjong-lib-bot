@@ -182,7 +182,7 @@ const selectResponse = async (
 				nip05: 'rinrin@nikolat.github.io',
 				picture: 'https://nikolat.github.io/avatar/rinrin.png',
 				website: 'https://github.com/nikolat/jong-rinrin',
-				lud16: 'nikolat@coinos.io'
+				lud16: 'nikolat@nikolat.github.io'
 			}),
 			kind: 0,
 			tags: [],
@@ -197,7 +197,7 @@ const selectResponse = async (
 				nip05: 'chunchun@nikolat.github.io',
 				picture: 'https://nikolat.github.io/avatar/chunchun.png',
 				website: 'https://github.com/nikolat/jong-chunchun',
-				lud16: 'nikolat@coinos.io'
+				lud16: 'nikolat@nikolat.github.io'
 			}),
 			kind: 0,
 			tags: [],
@@ -212,7 +212,7 @@ const selectResponse = async (
 				nip05: 'whanwhan@nikolat.github.io',
 				picture: 'https://nikolat.github.io/avatar/whanwhan.png',
 				website: 'https://github.com/nikolat/jong-whanwhan',
-				lud16: 'nikolat@coinos.io'
+				lud16: 'nikolat@nikolat.github.io'
 			}),
 			kind: 0,
 			tags: [],
